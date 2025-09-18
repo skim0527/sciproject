@@ -7,10 +7,7 @@
 [Uu]serSettings/
 [Mm]emoryCaptures/
 [Bb]in/
-*.png
-*.psd
-*.wav
-*.fbx
+
 
 # Rider / VSCode
 .vscode/

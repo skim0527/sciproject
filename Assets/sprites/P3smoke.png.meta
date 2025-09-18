@@ -1,0 +1,382 @@
+fileFormatVersion: 2
+guid: 3f2ea261aec4d48288bb4931294da795
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6214255268592752327
+    second: P3smoke_0
+  - first:
+      213: 370448404848025363
+    second: P3smoke_1
+  - first:
+      213: -6952270296834809787
+    second: P3smoke_2
+  - first:
+      213: 8501520621076808278
+    second: P3smoke_3
+  - first:
+      213: 2292047742542793520
+    second: P3smoke_4
+  - first:
+      213: -2044095833472203884
+    second: P3smoke_5
+  - first:
+      213: 3295122322740955978
+    second: P3smoke_6
+  - first:
+      213: -1740194269978031642
+    second: P3smoke_7
+  - first:
+      213: 1494394302591756007
+    second: P3smoke_8
+  - first:
+      213: 456742275524362560
+    second: P3smoke_9
+  - first:
+      213: -6268957754782147297
+    second: P3smoke_10
+  - first:
+      213: 8057208389490433798
+    second: P3smoke_11
+  - first:
+      213: 3604382622365317990
+    second: P3smoke_12
+  - first:
+      213: -4218241212242630495
+    second: P3smoke_13
+  - first:
+      213: -2405825519489126775
+    second: P3smoke_14
+  - first:
+      213: 7189482403613744168
+    second: P3smoke_15
+  - first:
+      213: -7472940921025170617
+    second: P3smoke_16
+  - first:
+      213: -1059745896788807873
+    second: P3smoke_17
+  - first:
+      213: -5912727987815855825
+    second: P3smoke_18
+  - first:
+      213: 4942347016776881401
+    second: P3smoke_19
+  - first:
+      213: 8903613770667312986
+    second: P3smoke_20
+  - first:
+      213: 2270319258090026153
+    second: P3smoke_21
+  - first:
+      213: 2970575250810293287
+    second: P3smoke_22
+  - first:
+      213: -2868870427401051131
+    second: P3smoke_23
+  - first:
+      213: 4069740297305387508
+    second: P3smoke_24
+  - first:
+      213: 6357455496947992806
+    second: P3smoke_25
+  - first:
+      213: 8673254480933966041
+    second: P3smoke_26
+  - first:
+      213: 7025830613339129986
+    second: P3smoke_27
+  - first:
+      213: -1820807054709241600
+    second: P3smoke_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: P3smoke_2
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 534
+        width: 742
+        height: 524
+      alignment: 9
+      pivot: {x: 0.502142, y: 0.07}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54069aeeff2948f90800000000000000
+      internalID: -6952270296834809787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P3smoke_8
+      rect:
+        serializedVersion: 2
+        x: 1176
+        y: 562
+        width: 526
+        height: 391
+      alignment: 9
+      pivot: {x: 0.48, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e6695853b72db410800000000000000
+      internalID: 1494394302591756007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P3smoke_13
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 13
+        width: 633
+        height: 493
+      alignment: 9
+      pivot: {x: 0.49999994, y: 0.07}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a86d5777fbc575c0800000000000000
+      internalID: -4218241212242630495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P3smoke_17
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 4
+        width: 527
+        height: 380
+      alignment: 9
+      pivot: {x: 0.49999976, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3fa9bdb8b60b41f0800000000000000
+      internalID: -1059745896788807873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P3smoke_27
+      rect:
+        serializedVersion: 2
+        x: 1401
+        y: 51
+        width: 455
+        height: 117
+      alignment: 9
+      pivot: {x: 0.49999973, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288c428e7b3c08160800000000000000
+      internalID: 7025830613339129986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d084f50a1ac49494f9cc19453e9ad2fd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      P3smoke_0: -6214255268592752327
+      P3smoke_1: 370448404848025363
+      P3smoke_10: -6268957754782147297
+      P3smoke_11: 8057208389490433798
+      P3smoke_12: 3604382622365317990
+      P3smoke_13: -4218241212242630495
+      P3smoke_14: -2405825519489126775
+      P3smoke_15: 7189482403613744168
+      P3smoke_16: -7472940921025170617
+      P3smoke_17: -1059745896788807873
+      P3smoke_18: -5912727987815855825
+      P3smoke_19: 4942347016776881401
+      P3smoke_2: -6952270296834809787
+      P3smoke_20: 8903613770667312986
+      P3smoke_21: 2270319258090026153
+      P3smoke_22: 2970575250810293287
+      P3smoke_23: -2868870427401051131
+      P3smoke_24: 4069740297305387508
+      P3smoke_25: 6357455496947992806
+      P3smoke_26: 8673254480933966041
+      P3smoke_27: 7025830613339129986
+      P3smoke_28: -1820807054709241600
+      P3smoke_3: 8501520621076808278
+      P3smoke_4: 2292047742542793520
+      P3smoke_5: -2044095833472203884
+      P3smoke_6: 3295122322740955978
+      P3smoke_7: -1740194269978031642
+      P3smoke_8: 1494394302591756007
+      P3smoke_9: 456742275524362560
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

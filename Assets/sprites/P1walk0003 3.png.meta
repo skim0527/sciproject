@@ -1,0 +1,582 @@
+fileFormatVersion: 2
+guid: 70d7a375f499f4e698068edb88e5e58d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2161232736128700985
+    second: P1walk0003 3_0
+  - first:
+      213: 5732550135108134867
+    second: P1walk0003 3_1
+  - first:
+      213: 1929172350212757479
+    second: P1walk0003 3_2
+  - first:
+      213: -9017779661170332294
+    second: P1walk0003 3_3
+  - first:
+      213: -5230629391679633239
+    second: P1walk0003 3_4
+  - first:
+      213: -4071495782231207230
+    second: P1walk0003 3_5
+  - first:
+      213: 4117643970481041360
+    second: P1walk0003 3_6
+  - first:
+      213: -2904521185229370726
+    second: P1walk0003 3_7
+  - first:
+      213: 2737473025657493130
+    second: P1walk0003 3_8
+  - first:
+      213: -6418182550533221979
+    second: P1walk0003 3_9
+  - first:
+      213: -5083881827338992699
+    second: P1walk0003 3_10
+  - first:
+      213: 4210967737454773546
+    second: P1walk0003 3_11
+  - first:
+      213: -1170618694850103884
+    second: P1walk0003 3_12
+  - first:
+      213: -4152015962137804780
+    second: P1walk0003 3_13
+  - first:
+      213: -4893352045448132598
+    second: P1walk0003 3_14
+  - first:
+      213: -2120205973492887986
+    second: P1walk0003 3_15
+  - first:
+      213: -1393317338980040762
+    second: P1walk0003 3_16
+  - first:
+      213: 8711602378860349486
+    second: P1walk0003 3_17
+  - first:
+      213: -3701971531976659789
+    second: P1walk0003 3_18
+  - first:
+      213: -8012311549837037389
+    second: P1walk0003 3_19
+  - first:
+      213: -4417172118039630268
+    second: P1walk0003 3_20
+  - first:
+      213: -4129506418341527254
+    second: P1walk0003 3_21
+  - first:
+      213: -3162253670257519325
+    second: P1walk0003 3_22
+  - first:
+      213: 1357588590144041239
+    second: P1walk0003 3_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: P1walk0003 3_0
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 706
+        width: 289
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd6a16f642c102e0800000000000000
+      internalID: -2161232736128700985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P1walk0003 3_1
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 708
+        width: 289
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7ec3cb9fb1e8f40800000000000000
+      internalID: 5732550135108134867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P1walk0003 3_2
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 913
+        width: 335
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7dfe4080cc5ca10800000000000000
+      internalID: 1929172350212757479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P1walk0003 3_3
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 753
+        width: 337
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d23392d296ad280800000000000000
+      internalID: -9017779661170332294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P1walk0003 3_5
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 357
+        width: 288
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c29b9368242f77c0800000000000000
+      internalID: -4071495782231207230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P1walk0003 3_6
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 355
+        width: 288
+        height: 300
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df2d0cff5fc42930800000000000000
+      internalID: 4117643970481041360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P1walk0003 3_7
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 598
+        width: 335
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a8ecfee5111b7d0800000000000000
+      internalID: -2904521185229370726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P1walk0003 3_9
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 181
+        width: 147
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a15bdba9f80ee6a0800000000000000
+      internalID: -6418182550533221979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P1walk0003 3_10
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 183
+        width: 147
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c34561e96c6279b0800000000000000
+      internalID: -5083881827338992699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P1walk0003 3_12
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 180
+        width: 147
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b5370ecf7021cfe0800000000000000
+      internalID: -1170618694850103884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P1walk0003 3_13
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 183
+        width: 147
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41046031b731166c0800000000000000
+      internalID: -4152015962137804780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P1walk0003 3_14
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 167
+        width: 829
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a080222ad32571cb0800000000000000
+      internalID: -4893352045448132598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P1walk0003 3_19
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 13
+        width: 829
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b03432b81d8ec090800000000000000
+      internalID: -8012311549837037389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P1walk0003 3_21
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 11
+        width: 362
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a21ce05aacb01b6c0800000000000000
+      internalID: -4129506418341527254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P1walk0003 3_23
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 11
+        width: 362
+        height: 145
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711b8a241af17d210800000000000000
+      internalID: 1357588590144041239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dddfd51917e8e4dca85f929dd3197fbd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      P1walk0003 3_0: -2161232736128700985
+      P1walk0003 3_1: 5732550135108134867
+      P1walk0003 3_10: -5083881827338992699
+      P1walk0003 3_11: 4210967737454773546
+      P1walk0003 3_12: -1170618694850103884
+      P1walk0003 3_13: -4152015962137804780
+      P1walk0003 3_14: -4893352045448132598
+      P1walk0003 3_15: -2120205973492887986
+      P1walk0003 3_16: -1393317338980040762
+      P1walk0003 3_17: 8711602378860349486
+      P1walk0003 3_18: -3701971531976659789
+      P1walk0003 3_19: -8012311549837037389
+      P1walk0003 3_2: 1929172350212757479
+      P1walk0003 3_20: -4417172118039630268
+      P1walk0003 3_21: -4129506418341527254
+      P1walk0003 3_22: -3162253670257519325
+      P1walk0003 3_23: 1357588590144041239
+      P1walk0003 3_3: -9017779661170332294
+      P1walk0003 3_4: -5230629391679633239
+      P1walk0003 3_5: -4071495782231207230
+      P1walk0003 3_6: 4117643970481041360
+      P1walk0003 3_7: -2904521185229370726
+      P1walk0003 3_8: 2737473025657493130
+      P1walk0003 3_9: -6418182550533221979
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

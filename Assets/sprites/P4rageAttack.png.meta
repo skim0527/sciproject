@@ -1,0 +1,306 @@
+fileFormatVersion: 2
+guid: 5682bb9dda1ea4ab8aa141266b2a4f18
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3939151502871736682
+    second: P4rageAttack_0
+  - first:
+      213: -6445548102783791013
+    second: P4rageAttack_1
+  - first:
+      213: 6314985818706325406
+    second: P4rageAttack_2
+  - first:
+      213: -75147010436451175
+    second: P4rageAttack_3
+  - first:
+      213: -8026123614918046426
+    second: P4rageAttack_4
+  - first:
+      213: -6202094139260134943
+    second: P4rageAttack_5
+  - first:
+      213: 7786027293032056626
+    second: P4rageAttack_6
+  - first:
+      213: 6562593720729865196
+    second: P4rageAttack_7
+  - first:
+      213: -8646768483083170830
+    second: P4rageAttack_8
+  - first:
+      213: -662863930035967546
+    second: P4rageAttack_9
+  - first:
+      213: 3816255658831962679
+    second: P4rageAttack_10
+  - first:
+      213: -5146754120295326700
+    second: P4rageAttack_11
+  - first:
+      213: 1203486945986859815
+    second: P4rageAttack_12
+  - first:
+      213: 3693292414200488488
+    second: P4rageAttack_13
+  - first:
+      213: -264438416726983256
+    second: P4rageAttack_14
+  - first:
+      213: -257306755417923587
+    second: P4rageAttack_15
+  - first:
+      213: 5870771272594977280
+    second: P4rageAttack_16
+  - first:
+      213: 1268385316410343481
+    second: P4rageAttack_17
+  - first:
+      213: -8527458556247385619
+    second: P4rageAttack_18
+  - first:
+      213: 1095402314491447609
+    second: P4rageAttack_19
+  - first:
+      213: -4984090423252893626
+    second: P4rageAttack_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 320
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: P4rageAttack_9
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 347
+        width: 373
+        height: 454
+      alignment: 9
+      pivot: {x: 0.50852215, y: 0.4624954}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c969c384c80dc6f0800000000000000
+      internalID: -662863930035967546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P4rageAttack_11
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 345
+        width: 379
+        height: 501
+      alignment: 9
+      pivot: {x: 0.5251618, y: 0.42655033}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41cd481756e0398b0800000000000000
+      internalID: -5146754120295326700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: P4rageAttack_14
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 364
+        width: 389
+        height: 445
+      alignment: 9
+      pivot: {x: 0.41828194, y: 0.4428523}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad750a39a6845cf0800000000000000
+      internalID: -264438416726983256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4ab4e185810ed4de48b62e8fb142de1f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      P4rageAttack_0: -3939151502871736682
+      P4rageAttack_1: -6445548102783791013
+      P4rageAttack_10: 3816255658831962679
+      P4rageAttack_11: -5146754120295326700
+      P4rageAttack_12: 1203486945986859815
+      P4rageAttack_13: 3693292414200488488
+      P4rageAttack_14: -264438416726983256
+      P4rageAttack_15: -257306755417923587
+      P4rageAttack_16: 5870771272594977280
+      P4rageAttack_17: 1268385316410343481
+      P4rageAttack_18: -8527458556247385619
+      P4rageAttack_19: 1095402314491447609
+      P4rageAttack_2: 6314985818706325406
+      P4rageAttack_20: -4984090423252893626
+      P4rageAttack_3: -75147010436451175
+      P4rageAttack_4: -8026123614918046426
+      P4rageAttack_5: -6202094139260134943
+      P4rageAttack_6: 7786027293032056626
+      P4rageAttack_7: 6562593720729865196
+      P4rageAttack_8: -8646768483083170830
+      P4rageAttack_9: -662863930035967546
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

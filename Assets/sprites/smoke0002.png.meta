@@ -1,0 +1,326 @@
+fileFormatVersion: 2
+guid: 2826664cb107a4892b043575bcd26c95
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4626349189280882393
+    second: smoke0002_0
+  - first:
+      213: -8934240699504615079
+    second: smoke0002_1
+  - first:
+      213: -6724821471180085437
+    second: smoke0002_2
+  - first:
+      213: -2884804524926050401
+    second: smoke0002_3
+  - first:
+      213: 2224563104295204151
+    second: smoke0002_4
+  - first:
+      213: 2137030366301998029
+    second: smoke0002_5
+  - first:
+      213: -2337697509230358398
+    second: smoke0002_6
+  - first:
+      213: 2299885125746233125
+    second: smoke0002_7
+  - first:
+      213: -3952307468831230450
+    second: smoke0002_8
+  - first:
+      213: 3767659154528971156
+    second: smoke0002_9
+  - first:
+      213: -3180185711868248895
+    second: smoke0002_10
+  - first:
+      213: 3525491708956159393
+    second: smoke0002_11
+  - first:
+      213: 3537563228281580566
+    second: smoke0002_12
+  - first:
+      213: 4693564595306603309
+    second: smoke0002_13
+  - first:
+      213: 4262454048806047047
+    second: smoke0002_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 200
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: smoke0002_1
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 584
+        width: 973
+        height: 481
+      alignment: 9
+      pivot: {x: 0.50163347, y: 0.07}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 951a0306b63330480800000000000000
+      internalID: -8934240699504615079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke0002_4
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 768
+        width: 526
+        height: 218
+      alignment: 9
+      pivot: {x: 0.49999976, y: 0.16}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 735b4fb6b5c3fde10800000000000000
+      internalID: 2224563104295204151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke0002_6
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 590
+        width: 456
+        height: 117
+      alignment: 9
+      pivot: {x: 0.49999973, y: 0.12}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28052024084de8fd0800000000000000
+      internalID: -2337697509230358398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke0002_9
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 121
+        width: 952
+        height: 366
+      alignment: 9
+      pivot: {x: 0.49999994, y: 0.07}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499a2740a0a694430800000000000000
+      internalID: 3767659154528971156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke0002_12
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 139
+        width: 863
+        height: 319
+      alignment: 9
+      pivot: {x: 0.49999973, y: 0.07}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c25386303f71130800000000000000
+      internalID: 3537563228281580566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2c6bd5237b09f479e9028aa2702aaff2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      smoke0002_0: -4626349189280882393
+      smoke0002_1: -8934240699504615079
+      smoke0002_10: -3180185711868248895
+      smoke0002_11: 3525491708956159393
+      smoke0002_12: 3537563228281580566
+      smoke0002_13: 4693564595306603309
+      smoke0002_14: 4262454048806047047
+      smoke0002_2: -6724821471180085437
+      smoke0002_3: -2884804524926050401
+      smoke0002_4: 2224563104295204151
+      smoke0002_5: 2137030366301998029
+      smoke0002_6: -2337697509230358398
+      smoke0002_7: 2299885125746233125
+      smoke0002_8: -3952307468831230450
+      smoke0002_9: 3767659154528971156
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
